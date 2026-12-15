@@ -14,17 +14,6 @@
 
 无需另装 NonToon。升级前备份材质，再替换原有的 `com.cotoon.shader`，只保留一份。
 
-## 常用设置
-
-| 效果 | 设置 |
-| --- | --- |
-| 光照和阴影 | 「场景光照」调暗部，「多灯与亮度限制」控制强光，「实时投影」调软硬和偏移。支持 VRCLightVolumes 与 LTCGI。 |
-| 描边和逆光 | 普通版在「描边与边缘光」调线宽、颜色与屏幕空间边缘光。「仅屏幕深度」模式需要相机深度纹理。 |
-| 眼睛 | 「面部与眼睛」使用关闭 sRGB 的遮罩，红通道标眼白，绿通道标虹膜和瞳孔，可隔开皮肤的阴影渐变。 |
-| 动态刘海投影 | 在脸部材质的「模板测试」启用「接收刘海投影」。从头发材质创建投影材质，追加到刘海网格的材质列表末尾。刘海需独立或位于最后一个子网格。 |
-
-桌面验证环境为 Unity 2022.3.22f1、Windows、D3D11。动态刘海投影和上述场景光照扩展使用内置管线。毛发版需要几何着色器支持。
-
 ## 致谢与许可
 
 感谢 lilxyzw 的 [NonToon](https://github.com/lilxyzw/NonToon) 和 [Shader Core](https://github.com/lilxyzw/Shader-Core)。光影效果与面板设计也参考了 [NaToon](https://github.com/chris0214/NaToon) 和 [lilToon](https://github.com/lilxyzw/lilToon)。
