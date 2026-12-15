@@ -1,8 +1,8 @@
 # CoToon
 
-面向 Unity 角色的卡通着色器，基于 NonToon 改编。可统一调节全身暗部，控制多灯下的高光，为眼睛保留环境光色和真实投影。
+面向 Unity 角色的卡通着色器，基于 NonToon魔改。可统一调节全身暗部，控制多灯下的高光，为眼睛保留环境光色和真实投影。
 
-[下载 v1.6.0](https://github.com/chris0214/CoToon/releases/tag/v1.6.0) · Unity 2022.3 · 推荐内置渲染管线（BIRP）
+[下载 v1.6.0](https://github.com/chris0214/CoToon/releases/tag/v1.6.0) · Unity 2022.3 · 内置渲染管线（BIRP）
 
 ## 安装
 
