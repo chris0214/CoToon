@@ -1,0 +1,155 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja-JP\n"
+
+msgid "AudioLink Amount"
+msgstr "AudioLink の反映量"
+
+msgid "AudioLink Band"
+msgstr "AudioLink の周波数帯"
+
+msgid "Bass"
+msgstr "低音"
+
+msgid "Emission"
+msgstr "発光"
+
+msgid "Emission Intensity"
+msgstr "発光強度"
+
+msgid "Emission Map"
+msgstr "発光マップ"
+
+msgid "HighMid"
+msgstr "中高音"
+
+msgid "LowMid"
+msgstr "中低音"
+
+msgid "Treble"
+msgstr "高音"
+
+msgid "UV Scroll XY / Pulse Hz Z / Pulse Floor W"
+msgstr "XY スクロール速度 / Z 点滅周波数 / W 最低輝度"
+
+msgid "Use Shared Mask"
+msgstr "共有マスクを使用"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "色"
+
+msgid "__CreateTexture"
+msgstr "テクスチャを作成"
+
+msgid "__Cutoff"
+msgstr "カットアウトしきい値"
+
+msgid "__Disable"
+msgstr "無効"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "両面グローバルイルミネーション"
+
+msgid "__EditTexture"
+msgstr "テクスチャを編集"
+
+msgid "__Enable"
+msgstr "有効"
+
+msgid "__EnableGPUInstancing"
+msgstr "GPU インスタンシングを有効化"
+
+msgid "__GradientIndex"
+msgstr "グラデーション番号"
+
+msgid "__Invert"
+msgstr "反転"
+
+msgid "__Main"
+msgstr "基本設定"
+
+msgid "__Mask"
+msgstr "マスク"
+
+msgid "__MaskChannel"
+msgstr "マスクチャンネル"
+
+msgid "__MultiplyAlbedo"
+msgstr "アルベド色を乗算"
+
+msgid "__Normal"
+msgstr "法線"
+
+msgid "__NormalMap"
+msgstr "法線マップ"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法線マップに粗さを含む"
+
+msgid "__Offset"
+msgstr "オフセット"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "範囲"
+
+msgid "__Remap"
+msgstr "マスク値の再マップ"
+
+msgid "__RenderQueue"
+msgstr "描画キュー"
+
+msgid "__Rendering"
+msgstr "描画設定"
+
+msgid "__RenderingMode"
+msgstr "描画モード"
+
+msgid "__Roughness"
+msgstr "粗さ"
+
+msgid "__SelectModules"
+msgstr "モジュール選択"
+
+msgid "__SharedGradients"
+msgstr "共有グラデーション"
+
+msgid "__SharedMask"
+msgstr "共有マスク"
+
+msgid "__Stencil"
+msgstr "ステンシル"
+
+msgid "__Strength"
+msgstr "強度"
+
+msgid "__Texture"
+msgstr "テクスチャ"
+
+msgid "__Tiling"
+msgstr "タイリング"
+
+msgid "__UV"
+msgstr "UV チャンネル"
+
+msgid "UV Scroll X"
+msgstr "UV 横スクロール"
+
+msgid "UV Scroll Y"
+msgstr "UV 縦スクロール"
+
+msgid "Pulse Hz"
+msgstr "パルス周波数（Hz）"
+
+msgid "Pulse Floor (0-1)"
+msgstr "パルスの最低輝度（0–1）"
+
+msgid "Pulse Hz must be above zero."
+msgstr "パルス周波数が 0 より大きい場合に使われます。"

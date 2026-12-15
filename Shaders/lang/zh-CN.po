@@ -1,0 +1,881 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh-CN\n"
+
+msgid "Cull"
+msgstr "面剔除"
+
+msgid "Off"
+msgstr "关闭"
+
+msgid "Front"
+msgstr "正面"
+
+msgid "Back"
+msgstr "背面"
+
+msgid "ZWrite"
+msgstr "写入深度"
+
+msgid "AlphaToMask"
+msgstr "透明度转覆盖率"
+
+msgid "Add Light Limit"
+msgstr "附加光上限（多灯过曝时调低）"
+
+msgid "Alpha To Mask"
+msgstr "透明度转覆盖率"
+
+msgid "Anti Light"
+msgstr "受光时减弱"
+
+msgid "Backlight Range"
+msgstr "逆光范围（越大越宽）"
+
+msgid "Backlight Dimming"
+msgstr "逆光压暗（0=只提边）"
+
+msgid "Backlight Sharpness"
+msgstr "逆光锐度（越大越硬）"
+
+msgid "Baked Backlight Strength"
+msgstr "烘焙逆光（0=关闭）"
+
+msgid "Baked Normal Blend"
+msgstr "烘焙法线（越大越立体）"
+
+msgid "Baked Ramp Lift"
+msgstr "烘焙暗部提亮（越大越亮）"
+
+msgid "Baked Specular Scale"
+msgstr "烘焙高光（0=关闭）"
+
+msgid "Camera Light Assist"
+msgstr "相机补光（暗房正面偏暗时调高）"
+
+msgid "Comp"
+msgstr "比较方式"
+
+msgid "Cutout"
+msgstr "裁切"
+
+msgid "Dark Ambient Floor"
+msgstr "暗部托底（0=不补光 / 0.12=防死黑）"
+
+msgid "Dither"
+msgstr "抖动裁切贴图"
+
+msgid "Use Dither Clip"
+msgstr "使用抖动裁切"
+
+msgid "DstBlendAlpha"
+msgstr "目标 Alpha 混合"
+
+msgid "DstBlendAlpha ForwardAdd"
+msgstr "追加灯目标 Alpha 混合"
+
+msgid "DstBlendRGB"
+msgstr "目标 RGB 混合"
+
+msgid "DstBlendRGB ForwardAdd"
+msgstr "追加灯目标 RGB 混合"
+
+msgid "ForwardAdd"
+msgstr "追加灯"
+
+msgid "Fresnel Power"
+msgstr "菲涅耳指数"
+
+msgid "From Vertex Color"
+msgstr "从顶点颜色读取"
+
+msgid "Fur"
+msgstr "毛发"
+
+msgid "Fur Noise"
+msgstr "毛发噪声贴图"
+
+msgid "LTCGI Detail Normal"
+msgstr "细节混入（脸部噪点多就调低）"
+
+msgid "LTCGI Diffuse Strength"
+msgstr "漫反射（0=关闭 / 1=原强度）"
+
+msgid "LTCGI Specular Mask Channel"
+msgstr "LTCGI 镜面遮罩通道"
+
+msgid "LTCGI Specular Mask Remap"
+msgstr "LTCGI 镜面遮罩重映射"
+
+msgid "LTCGI Specular Strength"
+msgstr "镜面反射（0=关闭）"
+
+msgid "Light Max Limit"
+msgstr "总光照上限（过曝时调低）"
+
+msgid "Noise Tiling"
+msgstr "毛发噪声平铺"
+
+msgid "Opaque"
+msgstr "不透明"
+
+msgid "Outline Albedo Tint"
+msgstr "底色染边（0=纯描边色）"
+
+msgid "Outline Color"
+msgstr "描边颜色"
+
+msgid "Outline Comp"
+msgstr "描边比较方式"
+
+msgid "Outline Darken"
+msgstr "染色压暗（越大越深）"
+
+msgid "Outline Distance Adaptive"
+msgstr "远处收细（0=不收细）"
+
+msgid "Outline Pass"
+msgstr "描边通过时操作"
+
+msgid "Outline Ref"
+msgstr "描边参考值"
+
+msgid "Outline Width"
+msgstr "描边宽度（0=关闭）"
+
+msgid "Outline Z Offset"
+msgstr "描边深度偏移"
+
+msgid "Pass"
+msgstr "通过时操作"
+
+msgid "Ref"
+msgstr "参考值"
+
+msgid "Rim Light Color"
+msgstr "边缘光颜色"
+
+msgid "Shadow Bias"
+msgstr "阴影偏置（过大会悬浮）"
+
+msgid "SrcBlendAlpha"
+msgstr "源 Alpha 混合"
+
+msgid "SrcBlendAlpha ForwardAdd"
+msgstr "追加灯源 Alpha 混合"
+
+msgid "SrcBlendRGB"
+msgstr "源 RGB 混合"
+
+msgid "SrcBlendRGB ForwardAdd"
+msgstr "追加灯源 RGB 混合"
+
+msgid "Subdivision"
+msgstr "毛发细分"
+
+msgid "Transparent"
+msgstr "半透明"
+
+msgid "Use LTCGI (BIRP)"
+msgstr "使用 LTCGI（内置管线）"
+
+msgid "Use VRC Light Volumes (BIRP)"
+msgstr "使用 VRC Light Volumes（内置管线）"
+
+msgid "Vector"
+msgstr "方向"
+
+msgid "Vertex Lights Per Pixel (BIRP)"
+msgstr "顶点灯逐像素计算（内置管线）"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "颜色"
+
+msgid "__CreateTexture"
+msgstr "创建贴图"
+
+msgid "__Cutoff"
+msgstr "裁切阈值"
+
+msgid "__Disable"
+msgstr "关闭"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "双面全局光照"
+
+msgid "__EditTexture"
+msgstr "编辑贴图"
+
+msgid "__Enable"
+msgstr "开启"
+
+msgid "__EnableGPUInstancing"
+msgstr "启用 GPU 实例化"
+
+msgid "__GradientIndex"
+msgstr "渐变条索引"
+
+msgid "__Invert"
+msgstr "反转"
+
+msgid "__Main"
+msgstr "基础设置"
+
+msgid "__Mask"
+msgstr "遮罩"
+
+msgid "__MaskChannel"
+msgstr "遮罩通道"
+
+msgid "__MultiplyAlbedo"
+msgstr "混入主贴图颜色"
+
+msgid "__Normal"
+msgstr "法线"
+
+msgid "__NormalMap"
+msgstr "法线贴图"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法线贴图含粗糙度"
+
+msgid "__Offset"
+msgstr "偏移"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "范围"
+
+msgid "__Remap"
+msgstr "遮罩重映射"
+
+msgid "__RenderQueue"
+msgstr "渲染队列"
+
+msgid "__Rendering"
+msgstr "渲染设置"
+
+msgid "__RenderingMode"
+msgstr "渲染模式"
+
+msgid "__Roughness"
+msgstr "粗糙度"
+
+msgid "__SelectModules"
+msgstr "选择模块"
+
+msgid "__SharedGradients"
+msgstr "共享渐变条"
+
+msgid "__SharedMask"
+msgstr "共享遮罩"
+
+msgid "__Stencil"
+msgstr "模板测试"
+
+msgid "__Strength"
+msgstr "强度"
+
+msgid "__Texture"
+msgstr "贴图"
+
+msgid "__Tiling"
+msgstr "平铺"
+
+msgid "__UV"
+msgstr "UV 通道"
+
+msgid "Outline"
+msgstr "描边"
+
+msgid "Backlight"
+msgstr "背光"
+
+msgid "Baked Volume GI"
+msgstr "烘焙与体积光照"
+
+msgid "LTCGI"
+msgstr "LTCGI"
+
+msgid "Multi Light Limits"
+msgstr "多灯与亮度限制"
+
+msgid "Auto"
+msgstr "自动"
+
+msgid "Face"
+msgstr "脸部"
+
+msgid "Skin"
+msgstr "皮肤"
+
+msgid "Hair"
+msgstr "头发"
+
+msgid "Cloth"
+msgstr "衣服布料"
+
+msgid "Metal / Hard Surface"
+msgstr "金属硬面"
+
+msgid "Eye"
+msgstr "眼睛"
+
+msgid "Effect"
+msgstr "特效"
+
+msgid "Material Role"
+msgstr "材质部位"
+
+msgid "Auto: {0}"
+msgstr "识别：{0}"
+
+msgid "Natural Balance"
+msgstr "自然均衡"
+
+msgid "Soft Anime"
+msgstr "柔和二次元"
+
+msgid "Dark Contrast"
+msgstr "暗调高反差"
+
+msgid "Deep Darkness"
+msgstr "极致暗黑"
+
+msgid "Recommend by Role"
+msgstr "按部位精调"
+
+msgid "Reset Core Defaults"
+msgstr "还原核心默认"
+
+msgid "Disable Optional Extensions"
+msgstr "关闭可选扩展"
+
+msgid "Repair Material State"
+msgstr "修复材质状态"
+
+msgid "On"
+msgstr "开启"
+
+msgid "Mixed"
+msgstr "混合"
+
+msgid "Not Applicable"
+msgstr "不适用"
+
+msgid "Unknown"
+msgstr "未知"
+
+msgid "Cutout + Dither"
+msgstr "裁切＋抖动"
+
+msgid "Vertex Color"
+msgstr "顶点色"
+
+msgid "Dimming"
+msgstr "背光压暗"
+
+msgid "Rim Only"
+msgstr "仅边缘光"
+
+msgid "4VL Per-Pixel"
+msgstr "四顶点灯逐像素"
+
+msgid "4VL Vertex"
+msgstr "四顶点灯逐顶点"
+
+msgid "Limits"
+msgstr "光照限制"
+
+msgid "Baked + Volumes"
+msgstr "烘焙＋体积光照"
+
+msgid "Baked"
+msgstr "烘焙光照"
+
+msgid "SDF"
+msgstr "双通道脸影"
+
+msgid "ShadeOffset"
+msgstr "阴影偏移"
+
+msgid "MirroredSDF"
+msgstr "镜像单通道脸影"
+
+msgid "Shade needs a gradient."
+msgstr "请选择阴影渐变。"
+
+msgid "This module is off."
+msgstr "此模块已关闭。"
+
+msgid "Not applicable to CotoonFur."
+msgstr "此设置不适用于 CotoonFur。"
+
+msgid "Inactive in Opaque mode."
+msgstr "不透明模式下不生效。"
+
+msgid "Dither clip is off."
+msgstr "抖动裁切已关闭。"
+
+msgid "Used by shadows and other shared clipping passes."
+msgstr "用于投影及其他共用裁切路径。"
+
+msgid "LTCGI is off."
+msgstr "LTCGI 已关闭。"
+
+msgid "Requires the Built-in Render Pipeline."
+msgstr "需要 Unity 内置渲染管线。"
+
+msgid "Unused by the current Shade mode."
+msgstr "当前阴影模式不使用此参数。"
+
+msgid "Screen depth is off."
+msgstr "屏幕深度已关闭。"
+
+msgid "AudioLink amount must be above zero."
+msgstr "AudioLink 强度大于零时生效。"
+
+msgid "Shared mask is off."
+msgstr "共享遮罩已关闭。"
+
+msgid "LTCGI settings are out of sync."
+msgstr "LTCGI 的开关与渲染标记不一致。"
+
+msgid "Module toggle and shader keywords are out of sync."
+msgstr "模块开关与 Shader 关键字不一致。"
+
+msgid "Rendering mode and render state are out of sync."
+msgstr "渲染模式与实际渲染设置不一致。"
+
+msgid "Dither clip is enabled without a valid 4x4 texture. The cutoff threshold is used."
+msgstr "启用了抖动裁切，但未指定有效 4×4 抖动贴图（将回退裁切阈值）。"
+
+msgid "Stockings needs a valid shared gradient."
+msgstr "丝袜需要选择有效的共享渐变。"
+
+msgid "Skipped: locked by a parent material."
+msgstr "已跳过：相关字段被上级材质锁定。"
+
+msgid "Change Rendering Mode"
+msgstr "切换渲染模式"
+
+msgid "Edit Emission Scroll"
+msgstr "修改自发光滚动或脉冲"
+
+msgid "Copy"
+msgstr "复制"
+
+msgid "Paste"
+msgstr "粘贴"
+
+msgid "Apply to parent"
+msgstr "应用到父材质"
+
+msgid "Revert"
+msgstr "恢复父材质值"
+
+msgid "Reset"
+msgstr "重置为默认值"
+
+msgid "Copy Name"
+msgstr "复制属性名"
+
+msgid "Cast Shadow"
+msgstr "实时投影"
+
+msgid "Cast Receive"
+msgstr "接收强度（脸上鼻影脏就调低）"
+
+msgid "Cast Blur Radius"
+msgstr "柔化半径（0=不额外采样）"
+
+msgid "Cast Quality"
+msgstr "柔化采样档位"
+
+msgid "Performance"
+msgstr "性能优先（4 点）"
+
+msgid "High Quality"
+msgstr "高质量（8 点）"
+
+msgid "Cast Sharpness"
+msgstr "投影锐化（1=硬边）"
+
+msgid "Cast Offset"
+msgstr "半影收扩（右移缩小暗区，硬切不动）"
+
+msgid "Cast Tint"
+msgstr "投影冷暖（白色不偏色）"
+
+msgid "Cast Edge Strength"
+msgstr "投影暖边（0=关闭）"
+
+msgid "Cast Edge Color"
+msgstr "投影边缘颜色"
+
+msgid "Backlight Rim Boost"
+msgstr "逆光提边（0=不提亮）"
+
+msgid "Outline Saturation"
+msgstr "描边提纯（1=原饱和度）"
+
+msgid "Part"
+msgstr "部位"
+
+msgid "Style"
+msgstr "风格"
+
+msgid "Atmosphere"
+msgstr "氛围"
+
+msgid "Quick"
+msgstr "快捷"
+
+msgid "Open Common"
+msgstr "展开常用"
+
+msgid "Collapse All"
+msgstr "全部折叠"
+
+msgid "Warm Diffusion"
+msgstr "暖调柔透"
+
+msgid "Clear Highlights"
+msgstr "清透高亮"
+
+msgid "Cool Sharp"
+msgstr "冷峻锐利"
+
+msgid "Stencil Default"
+msgstr "恢复默认"
+
+msgid "Write Face"
+msgstr "脸部写入参考"
+
+msgid "Test Hair"
+msgstr "头发参考"
+
+msgid "Global"
+msgstr "全局"
+
+msgid "Procedural"
+msgstr "程序化"
+
+msgid "Needs outline tint."
+msgstr "需先调高底色染边。"
+
+msgid "Shadow reception is off."
+msgstr "接收强度为零。"
+
+msgid "Blur is off."
+msgstr "半径大于零时生效。"
+
+msgid "Edge is off."
+msgstr "请先调高暖边强度。"
+
+msgid "Select Procedural or Enhanced Ramp."
+msgstr "切换到程序化或渐变增强后生效。"
+
+msgid "Guide Main"
+msgstr "风格按部位调整；氛围管亮度，采样档在多灯组。"
+
+msgid "Guide Cast Shadow"
+msgstr "眼周涂黑、发际线留白，选对应的共享遮罩通道。"
+
+msgid "Guide Outline"
+msgstr "从细线开始，底色染边让线条融入衣料。"
+
+msgid "Guide Backlight"
+msgstr "提高屏幕边缘光强度即可跟随灯光。没有深度图或在镜子里时使用几何轮廓。"
+
+msgid "Guide Baked Volume GI"
+msgstr "暗房先调托底。微弱蓝光下脸反而更暗时，提高暗部保色。"
+
+msgid "Guide Multi Light Limits"
+msgstr "前三档只调采样。强光保护将主光上限设为 0.9，亮部和追加灯保护设为 1。灯少时可能偏暗，可撤销。"
+
+msgid "Bright Room Protection"
+msgstr "应用强光保护"
+
+msgid "Guide LTCGI"
+msgstr "屏幕泛光调漫反射，亮斑调镜面反射。"
+
+msgid "Guide Fur"
+msgstr "先选噪声图，再调毛长和密度。"
+
+msgid "Guide __Stencil"
+msgstr "脸点「接收刘海投影」，头发点「创建刘海投影材质」并追加到刘海网格末尾。占用模板位 8，脸队列 2455，与旧方案 86 二选一。"
+
+msgid "Guide Shade"
+msgstr "无渐变选程序化；脸颊有杂纹就降低细节法线。"
+
+msgid "Guide Details"
+msgstr "先分配遮罩通道，再调局部贴图。"
+
+msgid "Guide Nearer"
+msgstr "贴近镜头时模型消失再开启。"
+
+msgid "Guide Lighten"
+msgstr "暗处看不清时少量提亮。"
+
+msgid "Guide Specular"
+msgstr "高光颜色为黑时不出亮斑。"
+
+msgid "Guide Rim Shade"
+msgstr "选渐变后观察轮廓的压暗。"
+
+msgid "Guide Rim Light"
+msgstr "先调颜色，再混入屏幕深度。"
+
+msgid "Guide Hair Specular"
+msgstr "有渐变就沿用；也可直接加主亮带，再偏移副亮带。"
+
+msgid "Guide Environment Reflection"
+msgstr "粗糙度越高，环境倒影越模糊。"
+
+msgid "Guide MatCaps"
+msgstr "先选球面贴图，再控制叠加范围。"
+
+msgid "Guide Fabric Sheen"
+msgstr "从低强度开始，侧看衣料的绒光。"
+
+msgid "Guide Stockings"
+msgstr "先选共享渐变，再用遮罩限定丝袜。"
+
+msgid "Guide Emission"
+msgstr "先定静态亮度，再加滚动和呼吸。"
+
+msgid "Guide Distance Fade"
+msgstr "拉远镜头检查淡出起点和终点。"
+
+msgid "Outline Light Response"
+msgstr "受光变浅，背光加深"
+
+msgid "Cast Use Mask"
+msgstr "按共享遮罩分区接收"
+
+msgid "Cast Mask Channel"
+msgstr "接收通道（黑免影，白正常）"
+
+msgid "Skin Transmission"
+msgstr "皮肤透光（逆光时边缘泛暖）"
+
+msgid "Skin Transmission Color"
+msgstr "透光颜色"
+
+msgid "Skin Thickness Mask"
+msgstr "透光遮罩（关闭=全区，白=薄）"
+
+msgid "Highlight Protection"
+msgstr "亮部保护（压住高亮，保留自发光）"
+
+msgid "Eye Light Floor"
+msgstr "眼睛托底（暗处保留瞳孔纹理）"
+
+msgid "Screen Rim Quality"
+msgstr "轮廓深度采样"
+
+msgid "Full Rim"
+msgstr "精细 8 点"
+
+msgid "Balanced Rim"
+msgstr "均衡 4 点"
+
+msgid "Geometry Rim"
+msgstr "仅几何（不读深度）"
+
+msgid "Transmission is off."
+msgstr "先提高皮肤透光强度。"
+
+msgid "Hair band is off."
+msgstr "先提高对应亮带的强度。"
+
+msgid "Lightweight"
+msgstr "轻量"
+
+msgid "Daily"
+msgstr "日常"
+
+msgid "Photo"
+msgstr "摄影"
+
+msgid "Stable Shadow Pattern"
+msgstr "固定软影采样（移动时减少颗粒游动）"
+
+msgid "Dark Tint Protection"
+msgstr "暗部保色（微弱彩光下补回亮度）"
+
+msgid "Additional Light Guard"
+msgstr "追加灯防过曝（内置管线，越高压光越强）"
+
+msgid "Eye Floor Mask"
+msgstr "眼睛托底遮罩（关=全材质，白=保留）"
+
+msgid "Needs dark ambient floor."
+msgstr "先提高暗部托底。"
+
+msgid "Needs eye light floor."
+msgstr "先提高眼睛托底。"
+
+msgid "Screen Rim Strength"
+msgstr "屏幕边缘光强度"
+
+msgid "Screen Rim Width"
+msgstr "边缘宽度（1080p 像素）"
+
+msgid "Screen Depth Only"
+msgstr "仅屏幕深度（8 点）"
+
+msgid "Eye lighting is off."
+msgstr "先启用眼部独立受光。"
+
+msgid "Disabled in depth-only mode."
+msgstr "仅屏幕深度模式不使用视角渐变。"
+
+msgid "Eye Lighting"
+msgstr "眼部独立受光"
+
+msgid "Sclera Only"
+msgstr "仅眼白"
+
+msgid "Sclera and Iris"
+msgstr "眼白与虹膜"
+
+msgid "Eye Mask RG"
+msgstr "眼部遮罩（R 眼白，G 虹膜）"
+
+msgid "Screen Rim Wrap"
+msgstr "边缘光向内渐变"
+
+msgid "Screen Rim Depth"
+msgstr "深度差阈值（米）"
+
+msgid "Screen Rim Direction"
+msgstr "光源方向性"
+
+msgid "Screen Rim Tint"
+msgstr "边缘光染色"
+
+msgid "Screen Rim Mask"
+msgstr "边缘光遮罩通道"
+
+msgid "Stencil Write Mask"
+msgstr "模板写入掩码"
+
+msgid "Receive Fringe"
+msgstr "接收刘海投影"
+
+msgid "Create Fringe Material"
+msgstr "创建刘海投影材质"
+
+msgid "Screen Contour"
+msgstr "屏幕边缘光"
+
+msgid "Dynamic Colored Outline"
+msgstr "动态彩色描边"
+
+msgid "Outline Additional Lights"
+msgstr "描边追加灯影响"
+
+msgid "Outline Light Spread"
+msgstr "描边受光范围"
+
+msgid "Presets and tools"
+msgstr "风格、氛围与快捷操作"
+
+msgid "All parameters"
+msgstr "全部参数"
+
+msgid "Base maps"
+msgstr "基础贴图"
+
+msgid "Lighting"
+msgstr "场景光照"
+
+msgid "Shadows"
+msgstr "阴影色阶"
+
+msgid "Face and eyes"
+msgstr "面部与眼睛"
+
+msgid "Contours"
+msgstr "描边与边缘光"
+
+msgid "Surface"
+msgstr "表面质感"
+
+msgid "Effects"
+msgstr "特效"
+
+msgid "Rendering"
+msgstr "渲染设置"
+
+msgid "Find by label, section or property ID"
+msgstr "搜索参数、分组或属性名。用空格组合多个关键词。"
+
+msgid "Clear filters"
+msgstr "清除筛选"
+
+msgid "Match case"
+msgstr "区分大小写"
+
+msgid "Changed only"
+msgstr "仅看改动"
+
+msgid "Compare with shader defaults"
+msgstr "仅显示与着色器默认值不同的参数。多选时，任一材质有差异就显示。"
+
+msgid "Property IDs"
+msgstr "参数名"
+
+msgid "Click an ID to copy it"
+msgstr "显示原始参数名，单击名称即可复制。"
+
+msgid "Expand"
+msgstr "全部展开"
+
+msgid "Collapse"
+msgstr "全部收起"
+
+msgid "No matching parameters. Clear filters or check the selected modules."
+msgstr "没有匹配的参数。请清除筛选或检查当前着色器已加载的模块。"
+
+msgid "Guide __Rendering"
+msgstr "剔除、混合与深度写入。更改渲染模式时会同步对应的渲染状态。"
+
+msgid "Guide ForwardAdd"
+msgstr "毛发版的追加灯混合方式。用多灯场景对比颜色和透明度变化。"
+
+msgid "Panel language"
+msgstr "zh-CN"
+
+msgid "Identity"
+msgstr "原值"
+
+msgid "_UseLTCGI synchronizes _LTCGI automatically."
+msgstr "开启或关闭 _UseLTCGI 时，内部标记 _LTCGI 会自动同步。"
+
+msgid "Fur uses noise clipping. _Cutoff, _CTDitherTex and _CTUseDither are unused."
+msgstr "毛发按噪声裁切，不使用 _Cutoff、_CTDitherTex 和 _CTUseDither。"
+
+msgid "Eye shading"
+msgstr "眼部受光"
+
+msgid "Skin translucency"
+msgstr "皮肤透光"
+
+msgid "Guide Eye shading"
+msgstr "遮罩的红通道标记眼白，绿通道标记虹膜。保留环境光和投影，隔开皮肤的阴影渐变。"
+
+msgid "Guide Skin translucency"
+msgstr "逆光时给皮肤边缘加暖色。关闭遮罩时影响整个材质。"
+
+msgid "Guide preview stencil"
+msgstr "接收刘海投影使用模板位 8。在 07～09 启用动态投影后，打开本面板，从顶部选择「刘海投影」调颜色和偏移。"

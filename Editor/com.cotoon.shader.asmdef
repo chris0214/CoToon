@@ -1,0 +1,19 @@
+{
+    "name": "com.cotoon.shader",
+    "rootNamespace": "Cotoon.Editor",
+    "references": [
+        "jp.lilxyzw.shadercore",
+        "jp.lilxyzw.shadercore.Core"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": false,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

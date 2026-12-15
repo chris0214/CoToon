@@ -1,0 +1,12 @@
+SC_int(_HairSpecularGradientIndex, -1, [SCGradientSelect], "__GradientIndex", "")
+SC_float(_HairSpecularMultiplyAlbedo, 0, [SCRange(0,1)], "__MultiplyAlbedo", "")
+SC_float(_HairPrimaryStrength, 0, [SCRange(0,1)], "Hair Primary Strength", "")
+SC_float(_HairPrimaryWidth, 0.16, [SCRange(0.01,0.6)], "Hair Primary Width", "")
+SC_float(_HairSecondaryStrength, 0, [SCRange(0,1)], "Hair Secondary Strength", "")
+SC_float(_HairSecondaryOffset, 0.27, [SCRange(_1,1)], "Hair Secondary Offset", "")
+SC_float(_HairSecondaryWidth, 0.07, [SCRange(0.01,0.6)], "Hair Secondary Width", "")
+SC_color(_HairSecondaryColor, (0.65,0.79,1,1), [], "Hair Secondary Color", "")
+SC_Foldout(SimpleFoldout)
+SC_uint(_HairSpecularMaskChannel, 3, [SCInHeader][SCMaskChannel], "__MaskChannel", "")
+SC_float4(_HairSpecularMaskRemap, (1,0,0,0), [SCRemap], "__Remap", "")
+SC_FoldoutEnd

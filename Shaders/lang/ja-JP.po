@@ -1,0 +1,881 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja-JP\n"
+
+msgid "Cull"
+msgstr "面カリング"
+
+msgid "Off"
+msgstr "無効"
+
+msgid "Front"
+msgstr "前面"
+
+msgid "Back"
+msgstr "背面"
+
+msgid "ZWrite"
+msgstr "深度を書き込む"
+
+msgid "AlphaToMask"
+msgstr "アルファをカバレッジに変換"
+
+msgid "Add Light Limit"
+msgstr "追加光の上限（白飛び時は下げる）"
+
+msgid "Alpha To Mask"
+msgstr "アルファをカバレッジに変換"
+
+msgid "Anti Light"
+msgstr "明るいほど弱める"
+
+msgid "Backlight Range"
+msgstr "逆光の範囲（大きいほど広い）"
+
+msgid "Backlight Dimming"
+msgstr "逆光時の暗さ（0=縁だけ明るく）"
+
+msgid "Backlight Sharpness"
+msgstr "逆光の鋭さ（大きいほどくっきり）"
+
+msgid "Baked Backlight Strength"
+msgstr "ベイク逆光（0=オフ）"
+
+msgid "Baked Normal Blend"
+msgstr "ベイク法線（上げると立体的）"
+
+msgid "Baked Ramp Lift"
+msgstr "ベイク影の持ち上げ（上げると明るい）"
+
+msgid "Baked Specular Scale"
+msgstr "ベイク反射（0=オフ）"
+
+msgid "Camera Light Assist"
+msgstr "カメラ補助光（正面が暗い時に上げる）"
+
+msgid "Comp"
+msgstr "比較方法"
+
+msgid "Cutout"
+msgstr "カットアウト"
+
+msgid "Dark Ambient Floor"
+msgstr "暗部の下限（0=補光なし / 0.12=黒つぶれ防止）"
+
+msgid "Dither"
+msgstr "ディザテクスチャ"
+
+msgid "Use Dither Clip"
+msgstr "ディザで切り抜く"
+
+msgid "DstBlendAlpha"
+msgstr "デスティネーションアルファブレンド"
+
+msgid "DstBlendAlpha ForwardAdd"
+msgstr "追加ライトのデスティネーションアルファブレンド"
+
+msgid "DstBlendRGB"
+msgstr "デスティネーション RGB ブレンド"
+
+msgid "DstBlendRGB ForwardAdd"
+msgstr "追加ライトのデスティネーション RGB ブレンド"
+
+msgid "ForwardAdd"
+msgstr "追加ライト"
+
+msgid "Fresnel Power"
+msgstr "フレネル指数"
+
+msgid "From Vertex Color"
+msgstr "頂点カラーから取得"
+
+msgid "Fur"
+msgstr "ファー"
+
+msgid "Fur Noise"
+msgstr "ファーノイズ"
+
+msgid "LTCGI Detail Normal"
+msgstr "細部の反映（顔のノイズが多い時は下げる）"
+
+msgid "LTCGI Diffuse Strength"
+msgstr "拡散光（0=オフ / 1=元の強さ）"
+
+msgid "LTCGI Specular Mask Channel"
+msgstr "LTCGI 鏡面マスクチャンネル"
+
+msgid "LTCGI Specular Mask Remap"
+msgstr "LTCGI 鏡面マスクの再マップ"
+
+msgid "LTCGI Specular Strength"
+msgstr "鏡面反射（0=オフ）"
+
+msgid "Light Max Limit"
+msgstr "明るさの上限（白飛び時は下げる）"
+
+msgid "Noise Tiling"
+msgstr "ノイズタイリング"
+
+msgid "Opaque"
+msgstr "不透明"
+
+msgid "Outline Albedo Tint"
+msgstr "輪郭への地色反映（0=指定色のみ）"
+
+msgid "Outline Color"
+msgstr "アウトラインの色"
+
+msgid "Outline Comp"
+msgstr "輪郭の比較方法"
+
+msgid "Outline Darken"
+msgstr "輪郭の暗さ（上げると濃い）"
+
+msgid "Outline Distance Adaptive"
+msgstr "遠距離で細く（0=一定）"
+
+msgid "Outline Pass"
+msgstr "輪郭の通過時の処理"
+
+msgid "Outline Ref"
+msgstr "輪郭の参照値"
+
+msgid "Outline Width"
+msgstr "輪郭の幅（0=オフ）"
+
+msgid "Outline Z Offset"
+msgstr "アウトラインの深度オフセット"
+
+msgid "Pass"
+msgstr "通過時の処理"
+
+msgid "Ref"
+msgstr "参照値"
+
+msgid "Rim Light Color"
+msgstr "リムライトの色"
+
+msgid "Shadow Bias"
+msgstr "影のバイアス（上げすぎると浮く）"
+
+msgid "SrcBlendAlpha"
+msgstr "ソースアルファブレンド"
+
+msgid "SrcBlendAlpha ForwardAdd"
+msgstr "追加ライトのソースアルファブレンド"
+
+msgid "SrcBlendRGB"
+msgstr "ソース RGB ブレンド"
+
+msgid "SrcBlendRGB ForwardAdd"
+msgstr "追加ライトのソース RGB ブレンド"
+
+msgid "Subdivision"
+msgstr "細分化"
+
+msgid "Transparent"
+msgstr "半透明"
+
+msgid "Use LTCGI (BIRP)"
+msgstr "LTCGI を使用（BIRP）"
+
+msgid "Use VRC Light Volumes (BIRP)"
+msgstr "VRC Light Volumes を使用（BIRP）"
+
+msgid "Vector"
+msgstr "方向"
+
+msgid "Vertex Lights Per Pixel (BIRP)"
+msgstr "頂点ライトをピクセルごとに計算（BIRP）"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "色"
+
+msgid "__CreateTexture"
+msgstr "テクスチャを作成"
+
+msgid "__Cutoff"
+msgstr "カットアウトしきい値"
+
+msgid "__Disable"
+msgstr "無効"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "両面グローバルイルミネーション"
+
+msgid "__EditTexture"
+msgstr "テクスチャを編集"
+
+msgid "__Enable"
+msgstr "有効"
+
+msgid "__EnableGPUInstancing"
+msgstr "GPU インスタンシングを有効化"
+
+msgid "__GradientIndex"
+msgstr "グラデーション番号"
+
+msgid "__Invert"
+msgstr "反転"
+
+msgid "__Main"
+msgstr "基本設定"
+
+msgid "__Mask"
+msgstr "マスク"
+
+msgid "__MaskChannel"
+msgstr "マスクチャンネル"
+
+msgid "__MultiplyAlbedo"
+msgstr "アルベド色を乗算"
+
+msgid "__Normal"
+msgstr "法線"
+
+msgid "__NormalMap"
+msgstr "法線マップ"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法線マップに粗さを含む"
+
+msgid "__Offset"
+msgstr "オフセット"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "範囲"
+
+msgid "__Remap"
+msgstr "マスク値の再マップ"
+
+msgid "__RenderQueue"
+msgstr "描画キュー"
+
+msgid "__Rendering"
+msgstr "描画設定"
+
+msgid "__RenderingMode"
+msgstr "描画モード"
+
+msgid "__Roughness"
+msgstr "粗さ"
+
+msgid "__SelectModules"
+msgstr "モジュール選択"
+
+msgid "__SharedGradients"
+msgstr "共有グラデーション"
+
+msgid "__SharedMask"
+msgstr "共有マスク"
+
+msgid "__Stencil"
+msgstr "ステンシル"
+
+msgid "__Strength"
+msgstr "強度"
+
+msgid "__Texture"
+msgstr "テクスチャ"
+
+msgid "__Tiling"
+msgstr "タイリング"
+
+msgid "__UV"
+msgstr "UV チャンネル"
+
+msgid "Outline"
+msgstr "アウトライン"
+
+msgid "Backlight"
+msgstr "逆光"
+
+msgid "Baked Volume GI"
+msgstr "ベイクとボリューム GI"
+
+msgid "LTCGI"
+msgstr "LTCGI"
+
+msgid "Multi Light Limits"
+msgstr "複数ライトと明るさ制限"
+
+msgid "Auto"
+msgstr "自動"
+
+msgid "Face"
+msgstr "顔"
+
+msgid "Skin"
+msgstr "肌"
+
+msgid "Hair"
+msgstr "髪"
+
+msgid "Cloth"
+msgstr "衣服・布"
+
+msgid "Metal / Hard Surface"
+msgstr "金属・硬質面"
+
+msgid "Eye"
+msgstr "目"
+
+msgid "Effect"
+msgstr "エフェクト"
+
+msgid "Material Role"
+msgstr "マテリアルの部位"
+
+msgid "Auto: {0}"
+msgstr "判定：{0}"
+
+msgid "Natural Balance"
+msgstr "自然なバランス"
+
+msgid "Soft Anime"
+msgstr "柔らかいアニメ調"
+
+msgid "Dark Contrast"
+msgstr "暗めの高コントラスト"
+
+msgid "Deep Darkness"
+msgstr "深いダーク調"
+
+msgid "Recommend by Role"
+msgstr "部位別に調整"
+
+msgid "Reset Core Defaults"
+msgstr "基本設定を初期値に戻す"
+
+msgid "Disable Optional Extensions"
+msgstr "オプション拡張をオフ"
+
+msgid "Repair Material State"
+msgstr "マテリアルの状態を修復"
+
+msgid "On"
+msgstr "有効"
+
+msgid "Mixed"
+msgstr "混在"
+
+msgid "Not Applicable"
+msgstr "対象外"
+
+msgid "Unknown"
+msgstr "不明"
+
+msgid "Cutout + Dither"
+msgstr "カットアウト＋ディザ"
+
+msgid "Vertex Color"
+msgstr "頂点カラー"
+
+msgid "Dimming"
+msgstr "逆光で減光"
+
+msgid "Rim Only"
+msgstr "リムのみ"
+
+msgid "4VL Per-Pixel"
+msgstr "4 頂点ライト（ピクセル単位）"
+
+msgid "4VL Vertex"
+msgstr "4 頂点ライト（頂点単位）"
+
+msgid "Limits"
+msgstr "光量制限"
+
+msgid "Baked + Volumes"
+msgstr "ベイク＋ボリューム"
+
+msgid "Baked"
+msgstr "ベイク"
+
+msgid "SDF"
+msgstr "2 チャンネル SDF"
+
+msgid "ShadeOffset"
+msgstr "影のオフセット"
+
+msgid "MirroredSDF"
+msgstr "ミラー SDF"
+
+msgid "Shade needs a gradient."
+msgstr "影のグラデーションが必要です。"
+
+msgid "This module is off."
+msgstr "このモジュールはオフです。"
+
+msgid "Not applicable to CotoonFur."
+msgstr "CotoonFur では使われません。"
+
+msgid "Inactive in Opaque mode."
+msgstr "不透明モードでは使われません。"
+
+msgid "Dither clip is off."
+msgstr "ディザでの切り抜きはオフです。"
+
+msgid "Used by shadows and other shared clipping passes."
+msgstr "影やその他の共通クリッピング処理で使われます。"
+
+msgid "LTCGI is off."
+msgstr "LTCGI はオフです。"
+
+msgid "Requires the Built-in Render Pipeline."
+msgstr "ビルトインレンダーパイプラインが必要です。"
+
+msgid "Unused by the current Shade mode."
+msgstr "現在の影モードでは使われません。"
+
+msgid "Screen depth is off."
+msgstr "画面深度はオフです。"
+
+msgid "AudioLink amount must be above zero."
+msgstr "AudioLink の強度が 0 より大きい場合に使われます。"
+
+msgid "Shared mask is off."
+msgstr "共通マスクはオフです。"
+
+msgid "LTCGI settings are out of sync."
+msgstr "LTCGI のスイッチと描画フラグが一致していません。"
+
+msgid "Module toggle and shader keywords are out of sync."
+msgstr "モジュールのスイッチとシェーダーキーワードが一致していません。"
+
+msgid "Rendering mode and render state are out of sync."
+msgstr "描画モードと実際の描画設定が一致していません。"
+
+msgid "Dither clip is enabled without a valid 4x4 texture. The cutoff threshold is used."
+msgstr "ディザでの切り抜きがオンですが、有効な 4×4 テクスチャが未指定のため、しきい値で切り抜きます。"
+
+msgid "Stockings needs a valid shared gradient."
+msgstr "ストッキングには有効な共通グラデーションが必要です。"
+
+msgid "Skipped: locked by a parent material."
+msgstr "親マテリアルが項目をロックしているためスキップしました。"
+
+msgid "Change Rendering Mode"
+msgstr "描画モードを変更"
+
+msgid "Edit Emission Scroll"
+msgstr "発光のスクロール・パルスを変更"
+
+msgid "Copy"
+msgstr "コピー"
+
+msgid "Paste"
+msgstr "貼り付け"
+
+msgid "Apply to parent"
+msgstr "親に適用"
+
+msgid "Revert"
+msgstr "親の値に戻す"
+
+msgid "Reset"
+msgstr "初期値に戻す"
+
+msgid "Copy Name"
+msgstr "プロパティ名をコピー"
+
+msgid "Cast Shadow"
+msgstr "リアルタイム影"
+
+msgid "Cast Receive"
+msgstr "影の強さ（鼻の影が濃い時は下げる）"
+
+msgid "Cast Blur Radius"
+msgstr "ぼかし半径（0=追加サンプルなし）"
+
+msgid "Cast Quality"
+msgstr "ぼかし品質"
+
+msgid "Performance"
+msgstr "軽量（4 点）"
+
+msgid "High Quality"
+msgstr "高品質（8 点）"
+
+msgid "Cast Sharpness"
+msgstr "影の鋭さ（1=くっきり）"
+
+msgid "Cast Offset"
+msgstr "半影の幅（右で暗部を縮小・硬い影は固定）"
+
+msgid "Cast Tint"
+msgstr "影の色（白で変化なし）"
+
+msgid "Cast Edge Strength"
+msgstr "影の縁の赤み（0=オフ）"
+
+msgid "Cast Edge Color"
+msgstr "影の縁の色"
+
+msgid "Backlight Rim Boost"
+msgstr "逆光の縁（0=強調なし）"
+
+msgid "Outline Saturation"
+msgstr "輪郭の彩度（1=元の彩度）"
+
+msgid "Part"
+msgstr "部位"
+
+msgid "Style"
+msgstr "質感"
+
+msgid "Atmosphere"
+msgstr "照明"
+
+msgid "Quick"
+msgstr "操作"
+
+msgid "Open Common"
+msgstr "よく使う項目を開く"
+
+msgid "Collapse All"
+msgstr "すべて閉じる"
+
+msgid "Warm Diffusion"
+msgstr "暖かく柔らかく"
+
+msgid "Clear Highlights"
+msgstr "明るくクリア"
+
+msgid "Cool Sharp"
+msgstr "寒色でくっきり"
+
+msgid "Stencil Default"
+msgstr "初期値に戻す"
+
+msgid "Write Face"
+msgstr "顔に値を書き込む"
+
+msgid "Test Hair"
+msgstr "髪で参照"
+
+msgid "Global"
+msgstr "全体"
+
+msgid "Procedural"
+msgstr "自動生成"
+
+msgid "Needs outline tint."
+msgstr "地色の反映を上げてください。"
+
+msgid "Shadow reception is off."
+msgstr "影の強さがゼロです。"
+
+msgid "Blur is off."
+msgstr "半径がゼロより大きい時に有効です。"
+
+msgid "Edge is off."
+msgstr "縁の強さを上げてください。"
+
+msgid "Select Procedural or Enhanced Ramp."
+msgstr "自動生成かグラデ調整で有効です。"
+
+msgid "Guide Main"
+msgstr "部位別のスタイル、明るさは雰囲気、品質は多灯設定で調整。"
+
+msgid "Guide Cast Shadow"
+msgstr "目元は黒、髪の生え際は白。共有マスクのチャンネルを指定します。"
+
+msgid "Guide Outline"
+msgstr "細めから始め、地色を混ぜて輪郭をなじませます。"
+
+msgid "Guide Backlight"
+msgstr "スクリーンリム強度を上げると光に反応します。深度が無い場合と鏡では形状を使います。"
+
+msgid "Guide Baked Volume GI"
+msgstr "暗部の下限を調整し、弱い青色光で顔が暗くなるときは暗部の色保護を上げます。"
+
+msgid "Guide Multi Light Limits"
+msgstr "最初の3つはサンプルのみ。強光保護は主光源上限を0.9、白飛びと追加光の抑制を1にします。暗くなりすぎたら元に戻せます。"
+
+msgid "Bright Room Protection"
+msgstr "強光保護を適用"
+
+msgid "Guide LTCGI"
+msgstr "画面の光は拡散、光沢は鏡面反射で調整します。"
+
+msgid "Guide Fur"
+msgstr "ノイズを選んでから毛の長さと密度を調整します。"
+
+msgid "Guide __Stencil"
+msgstr "顔で前髪の影を受け、髪で作成した影マテリアルを最後に追加。ビット 8、顔のキュー 2455。従来の 86 とは併用不可。"
+
+msgid "Guide Shade"
+msgstr "グラデなしなら自動生成。頬の凹凸は細部の法線を下げます。"
+
+msgid "Guide Details"
+msgstr "マスクを割り当ててから部分画像を調整します。"
+
+msgid "Guide Nearer"
+msgstr "カメラに近づくと消える時に有効にします。"
+
+msgid "Guide Lighten"
+msgstr "暗い場所で少しずつ明るくします。"
+
+msgid "Guide Specular"
+msgstr "反射色が黒だと光沢は出ません。"
+
+msgid "Guide Rim Shade"
+msgstr "グラデを選び、縁の暗さを確認します。"
+
+msgid "Guide Rim Light"
+msgstr "色を決めてから画面の深度を混ぜます。"
+
+msgid "Guide Hair Specular"
+msgstr "グラデなしでも主光沢を追加し、副光沢をずらせます。"
+
+msgid "Guide Environment Reflection"
+msgstr "粗さを上げると映り込みがぼけます。"
+
+msgid "Guide MatCaps"
+msgstr "マットキャップを選び、適用範囲を調整します。"
+
+msgid "Guide Fabric Sheen"
+msgstr "弱めから始め、斜めから布の光沢を確認します。"
+
+msgid "Guide Stockings"
+msgstr "共有グラデを選び、マスクで範囲を限定します。"
+
+msgid "Guide Emission"
+msgstr "基本の明るさを決めてからスクロールや点滅を加えます。"
+
+msgid "Guide Distance Fade"
+msgstr "カメラを離してフェードの開始と終了を確認します。"
+
+msgid "Outline Light Response"
+msgstr "光側を薄く、影側を濃く"
+
+msgid "Cast Use Mask"
+msgstr "共有マスクで影を分ける"
+
+msgid "Cast Mask Channel"
+msgstr "受ける影（黒で無効・白で通常）"
+
+msgid "Skin Transmission"
+msgstr "肌の透け感（逆光で縁を暖かく）"
+
+msgid "Skin Transmission Color"
+msgstr "透過光の色"
+
+msgid "Skin Thickness Mask"
+msgstr "透過マスク（オフで全体・白で薄く）"
+
+msgid "Highlight Protection"
+msgstr "白飛び抑制（発光は維持）"
+
+msgid "Eye Light Floor"
+msgstr "瞳の最低光量（暗所で模様を残す）"
+
+msgid "Screen Rim Quality"
+msgstr "輪郭の深度サンプル"
+
+msgid "Full Rim"
+msgstr "精細 8 点"
+
+msgid "Balanced Rim"
+msgstr "標準 4 点"
+
+msgid "Geometry Rim"
+msgstr "形状のみ（深度なし）"
+
+msgid "Transmission is off."
+msgstr "肌の透け感を上げてください。"
+
+msgid "Hair band is off."
+msgstr "対応する光沢の強さを上げてください。"
+
+msgid "Lightweight"
+msgstr "軽量"
+
+msgid "Daily"
+msgstr "日常"
+
+msgid "Photo"
+msgstr "撮影"
+
+msgid "Stable Shadow Pattern"
+msgstr "ソフト影のサンプルを固定（移動時のちらつきを軽減）"
+
+msgid "Dark Tint Protection"
+msgstr "暗部の色保護（弱い色光で明るさを補う）"
+
+msgid "Additional Light Guard"
+msgstr "追加ライトの白飛び抑制（ビルトインのみ）"
+
+msgid "Eye Floor Mask"
+msgstr "瞳の最低輝度マスク（オフで全体、白で適用）"
+
+msgid "Needs dark ambient floor."
+msgstr "暗部の最低輝度を上げてください。"
+
+msgid "Needs eye light floor."
+msgstr "瞳の最低輝度を上げてください。"
+
+msgid "Screen Rim Strength"
+msgstr "スクリーンリム強度"
+
+msgid "Screen Rim Width"
+msgstr "リム幅（1080p ピクセル）"
+
+msgid "Screen Depth Only"
+msgstr "画面深度のみ（8 点）"
+
+msgid "Eye lighting is off."
+msgstr "目の独立ライティングがオフです。"
+
+msgid "Disabled in depth-only mode."
+msgstr "画面深度のみのモードでは無効です。"
+
+msgid "Eye Lighting"
+msgstr "目の独立ライティング"
+
+msgid "Sclera Only"
+msgstr "白目のみ"
+
+msgid "Sclera and Iris"
+msgstr "白目と虹彩"
+
+msgid "Eye Mask RG"
+msgstr "目のマスク（R 白目、G 虹彩）"
+
+msgid "Screen Rim Wrap"
+msgstr "リムの回り込み"
+
+msgid "Screen Rim Depth"
+msgstr "深度差の閾値（m）"
+
+msgid "Screen Rim Direction"
+msgstr "光の方向性"
+
+msgid "Screen Rim Tint"
+msgstr "リムの色合い"
+
+msgid "Screen Rim Mask"
+msgstr "リムマスクチャンネル"
+
+msgid "Stencil Write Mask"
+msgstr "ステンシル書き込みマスク"
+
+msgid "Receive Fringe"
+msgstr "前髪の影を受ける"
+
+msgid "Create Fringe Material"
+msgstr "前髪の影マテリアルを作成"
+
+msgid "Screen Contour"
+msgstr "スクリーンリム"
+
+msgid "Dynamic Colored Outline"
+msgstr "動的なカラー輪郭線"
+
+msgid "Outline Additional Lights"
+msgstr "輪郭線の追加ライト"
+
+msgid "Outline Light Spread"
+msgstr "輪郭線の受光範囲"
+
+msgid "Presets and tools"
+msgstr "プリセットとツール"
+
+msgid "All parameters"
+msgstr "すべて"
+
+msgid "Base maps"
+msgstr "基本"
+
+msgid "Lighting"
+msgstr "ライティング"
+
+msgid "Shadows"
+msgstr "陰影"
+
+msgid "Face and eyes"
+msgstr "顔と瞳"
+
+msgid "Contours"
+msgstr "輪郭とリム"
+
+msgid "Surface"
+msgstr "質感"
+
+msgid "Effects"
+msgstr "エフェクト"
+
+msgid "Rendering"
+msgstr "描画設定"
+
+msgid "Find by label, section or property ID"
+msgstr "名前、グループ、プロパティ ID で検索。スペース区切りで絞り込み。"
+
+msgid "Clear filters"
+msgstr "クリア"
+
+msgid "Match case"
+msgstr "大文字と小文字を区別"
+
+msgid "Changed only"
+msgstr "変更のみ"
+
+msgid "Compare with shader defaults"
+msgstr "シェーダー初期値と異なる項目を表示します。複数選択時はどれか一つが異なれば表示します。"
+
+msgid "Property IDs"
+msgstr "ID 表示"
+
+msgid "Click an ID to copy it"
+msgstr "プロパティ ID をクリックしてコピー"
+
+msgid "Expand"
+msgstr "展開"
+
+msgid "Collapse"
+msgstr "折りたたむ"
+
+msgid "No matching parameters. Clear filters or check the selected modules."
+msgstr "該当する項目はありません。フィルターや選択中のモジュールを確認してください。"
+
+msgid "Guide __Rendering"
+msgstr "カリング、合成、深度書き込み。描画モードの変更で一部の設定が同期されます。"
+
+msgid "Guide ForwardAdd"
+msgstr "ファーの追加ライトの合成設定。複数ライトで色と透明度を確認します。"
+
+msgid "Panel language"
+msgstr "ja-JP"
+
+msgid "Identity"
+msgstr "標準"
+
+msgid "_UseLTCGI synchronizes _LTCGI automatically."
+msgstr "_UseLTCGI を切り替えると _LTCGI が自動で同期されます。"
+
+msgid "Fur uses noise clipping. _Cutoff, _CTDitherTex and _CTUseDither are unused."
+msgstr "ファーはノイズで切り抜くため _Cutoff、_CTDitherTex、_CTUseDither は使用しません。"
+
+msgid "Eye shading"
+msgstr "瞳のライティング"
+
+msgid "Skin translucency"
+msgstr "肌の透過光"
+
+msgid "Guide Eye shading"
+msgstr "マスクの赤は白目、緑は虹彩。環境光と投影を保ち、肌の陰影グラデーションを分離します。"
+
+msgid "Guide Skin translucency"
+msgstr "逆光で肌の縁を暖かくします。マスクをオフにするとマテリアル全体に適用されます。"
+
+msgid "Guide preview stencil"
+msgstr "前髪の影の受信にはステンシル値 8 を使います。ルーム 07～09 で動的投影をオンにし、上のマテリアルから前髪の影を選んで色と位置を調整します。"

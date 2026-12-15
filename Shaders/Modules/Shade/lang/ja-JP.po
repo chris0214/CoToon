@@ -1,0 +1,188 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: ja-JP\n"
+
+msgid "Blend Vertical Light Vector"
+msgstr "光の上下成分を反映"
+
+msgid "Flip SDF Horizontally"
+msgstr "顔影を左右反転"
+
+msgid "MirroredSDF"
+msgstr "反転式 1 チャンネル SDF"
+
+msgid "SDF"
+msgstr "2 チャンネル SDF"
+
+msgid "SDF Edge Softness"
+msgstr "顔影の境界の柔らかさ"
+
+msgid "SDF Head Yaw Offset"
+msgstr "顔の水平回転オフセット"
+
+msgid "SDF Map"
+msgstr "顔影マップ"
+
+msgid "SDF Threshold Offset"
+msgstr "顔影のしきい値オフセット"
+
+msgid "SDF Type"
+msgstr "顔影モード"
+
+msgid "Shade"
+msgstr "陰影と顔の影"
+
+msgid "ShadeOffset"
+msgstr "影のオフセット"
+
+msgid "Shadow Baked Tint"
+msgstr "影の環境色（大きいほど周囲になじむ）"
+
+msgid "Shadow Chroma"
+msgstr "影の彩度（大きいほど鮮やか）"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "色"
+
+msgid "__CreateTexture"
+msgstr "テクスチャを作成"
+
+msgid "__Cutoff"
+msgstr "カットアウトしきい値"
+
+msgid "__Disable"
+msgstr "無効"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "両面グローバルイルミネーション"
+
+msgid "__EditTexture"
+msgstr "テクスチャを編集"
+
+msgid "__Enable"
+msgstr "有効"
+
+msgid "__EnableGPUInstancing"
+msgstr "GPU インスタンシングを有効化"
+
+msgid "__GradientIndex"
+msgstr "グラデーション番号"
+
+msgid "__Invert"
+msgstr "反転"
+
+msgid "__Main"
+msgstr "基本設定"
+
+msgid "__Mask"
+msgstr "マスク"
+
+msgid "__MaskChannel"
+msgstr "マスクチャンネル"
+
+msgid "__MultiplyAlbedo"
+msgstr "アルベド色を乗算"
+
+msgid "__Normal"
+msgstr "法線"
+
+msgid "__NormalMap"
+msgstr "法線マップ"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法線マップに粗さを含む"
+
+msgid "__Offset"
+msgstr "オフセット"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "範囲"
+
+msgid "__Remap"
+msgstr "マスク値の再マップ"
+
+msgid "__RenderQueue"
+msgstr "描画キュー"
+
+msgid "__Rendering"
+msgstr "描画設定"
+
+msgid "__RenderingMode"
+msgstr "描画モード"
+
+msgid "__Roughness"
+msgstr "粗さ"
+
+msgid "__SelectModules"
+msgstr "モジュール選択"
+
+msgid "__SharedGradients"
+msgstr "共有グラデーション"
+
+msgid "__SharedMask"
+msgstr "共有マスク"
+
+msgid "__Stencil"
+msgstr "ステンシル"
+
+msgid "__Strength"
+msgstr "強度"
+
+msgid "__Texture"
+msgstr "テクスチャ"
+
+msgid "__Tiling"
+msgstr "タイリング"
+
+msgid "__UV"
+msgstr "UV チャンネル"
+
+msgid "Shade Mode"
+msgstr "陰影モード"
+
+msgid "Legacy"
+msgstr "従来通り（グラデなしで無効）"
+
+msgid "Procedural"
+msgstr "自動生成（テクスチャ不要）"
+
+msgid "Enhanced Ramp"
+msgstr "グラデ調整"
+
+msgid "Shade Shift"
+msgstr "境界の位置（右で明部を広げる）"
+
+msgid "Shade Softness"
+msgstr "境界のぼかし（0=くっきり / 1=滑らか）"
+
+msgid "Shade Contrast"
+msgstr "影の濃さ（1=元の色 / 2=濃い）"
+
+msgid "Shade Tint"
+msgstr "影に重ねる色（白で変化なし）"
+
+msgid "Shade Detail Normal"
+msgstr "細部の法線（頬の凹凸が目立つ時は下げる）"
+
+msgid "Terminator Strength"
+msgstr "境界の赤み（0=オフ）"
+
+msgid "Terminator Width"
+msgstr "赤みの幅（大きいほど広い）"
+
+msgid "Terminator Color"
+msgstr "境界の色"
+
+msgid "Shade Overlap Protection"
+msgstr "影の重なり抑制（1で暗い方のみ）"
+
+msgid "Shadow Hue"
+msgstr "影の色相（0で元の色）"

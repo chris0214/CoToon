@@ -1,0 +1,188 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh-CN\n"
+
+msgid "Blend Vertical Light Vector"
+msgstr "混入垂直光照方向"
+
+msgid "Flip SDF Horizontally"
+msgstr "左右翻转脸影"
+
+msgid "MirroredSDF"
+msgstr "镜像单通道 SDF"
+
+msgid "SDF"
+msgstr "双通道 SDF"
+
+msgid "SDF Edge Softness"
+msgstr "脸影边缘柔和度"
+
+msgid "SDF Head Yaw Offset"
+msgstr "脸部朝向偏角"
+
+msgid "SDF Map"
+msgstr "脸部阴影贴图"
+
+msgid "SDF Threshold Offset"
+msgstr "脸影阈值偏移"
+
+msgid "SDF Type"
+msgstr "脸部阴影模式"
+
+msgid "Shade"
+msgstr "自身明暗与脸影"
+
+msgid "ShadeOffset"
+msgstr "阴影偏移"
+
+msgid "Shadow Baked Tint"
+msgstr "暗部环境染色（越大越随场景）"
+
+msgid "Shadow Chroma"
+msgstr "暗部提纯（越大越鲜艳）"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "颜色"
+
+msgid "__CreateTexture"
+msgstr "创建贴图"
+
+msgid "__Cutoff"
+msgstr "裁切阈值"
+
+msgid "__Disable"
+msgstr "关闭"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "双面全局光照"
+
+msgid "__EditTexture"
+msgstr "编辑贴图"
+
+msgid "__Enable"
+msgstr "开启"
+
+msgid "__EnableGPUInstancing"
+msgstr "启用 GPU 实例化"
+
+msgid "__GradientIndex"
+msgstr "渐变条索引"
+
+msgid "__Invert"
+msgstr "反转"
+
+msgid "__Main"
+msgstr "基础设置"
+
+msgid "__Mask"
+msgstr "遮罩"
+
+msgid "__MaskChannel"
+msgstr "遮罩通道"
+
+msgid "__MultiplyAlbedo"
+msgstr "混入主贴图颜色"
+
+msgid "__Normal"
+msgstr "法线"
+
+msgid "__NormalMap"
+msgstr "法线贴图"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法线贴图含粗糙度"
+
+msgid "__Offset"
+msgstr "偏移"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "范围"
+
+msgid "__Remap"
+msgstr "遮罩重映射"
+
+msgid "__RenderQueue"
+msgstr "渲染队列"
+
+msgid "__Rendering"
+msgstr "渲染设置"
+
+msgid "__RenderingMode"
+msgstr "渲染模式"
+
+msgid "__Roughness"
+msgstr "粗糙度"
+
+msgid "__SelectModules"
+msgstr "选择模块"
+
+msgid "__SharedGradients"
+msgstr "共享渐变条"
+
+msgid "__SharedMask"
+msgstr "共享遮罩"
+
+msgid "__Stencil"
+msgstr "模板测试"
+
+msgid "__Strength"
+msgstr "强度"
+
+msgid "__Texture"
+msgstr "贴图"
+
+msgid "__Tiling"
+msgstr "平铺"
+
+msgid "__UV"
+msgstr "UV 通道"
+
+msgid "Shade Mode"
+msgstr "明暗模式"
+
+msgid "Legacy"
+msgstr "原版兼容（无渐变则关闭）"
+
+msgid "Procedural"
+msgstr "程序化（无需贴图）"
+
+msgid "Enhanced Ramp"
+msgstr "渐变增强"
+
+msgid "Shade Shift"
+msgstr "分界偏移（向右扩大亮面）"
+
+msgid "Shade Softness"
+msgstr "交界软硬（0=硬切 / 1=柔和）"
+
+msgid "Shade Contrast"
+msgstr "暗部对比（1=原色 / 2=加深）"
+
+msgid "Shade Tint"
+msgstr "暗部叠色（白色不偏色）"
+
+msgid "Shade Detail Normal"
+msgstr "细节法线（脸颊有杂纹就调低）"
+
+msgid "Terminator Strength"
+msgstr "交界暖边（0=关闭）"
+
+msgid "Terminator Width"
+msgstr "暖边宽度（越大越宽）"
+
+msgid "Terminator Color"
+msgstr "交界暖边颜色"
+
+msgid "Shade Overlap Protection"
+msgstr "叠影保护（1=两层阴影取较深一层）"
+
+msgid "Shadow Hue"
+msgstr "暗面色相（0=保留原色）"

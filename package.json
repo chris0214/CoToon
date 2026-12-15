@@ -1,0 +1,12 @@
+{
+  "name": "com.cotoon.shader",
+  "displayName": "Cotoon",
+  "version": "1.6.0",
+  "description": "Toon shaders and material tools for avatars, based on NonToon. Requires Shader Core 0.3.x.",
+  "unity": "2022.3",
+  "hideInEditor": false,
+  "license": "SEE LICENSE IN LICENSE",
+  "vpmDependencies": {
+    "jp.lilxyzw.shadercore": "^0.3.0"
+  }
+}

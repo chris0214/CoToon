@@ -1,0 +1,110 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Language: zh-CN\n"
+
+msgid "Specular"
+msgstr "各向异性高光"
+
+msgid "__Alpha"
+msgstr "透明度"
+
+msgid "__Color"
+msgstr "颜色"
+
+msgid "__CreateTexture"
+msgstr "创建贴图"
+
+msgid "__Cutoff"
+msgstr "裁切阈值"
+
+msgid "__Disable"
+msgstr "关闭"
+
+msgid "__DoubleSidedGlobalIllumination"
+msgstr "双面全局光照"
+
+msgid "__EditTexture"
+msgstr "编辑贴图"
+
+msgid "__Enable"
+msgstr "开启"
+
+msgid "__EnableGPUInstancing"
+msgstr "启用 GPU 实例化"
+
+msgid "__GradientIndex"
+msgstr "渐变条索引"
+
+msgid "__Invert"
+msgstr "反转"
+
+msgid "__Main"
+msgstr "基础设置"
+
+msgid "__Mask"
+msgstr "遮罩"
+
+msgid "__MaskChannel"
+msgstr "遮罩通道"
+
+msgid "__MultiplyAlbedo"
+msgstr "混入主贴图颜色"
+
+msgid "__Normal"
+msgstr "法线"
+
+msgid "__NormalMap"
+msgstr "法线贴图"
+
+msgid "__NormalMapWithRoughness"
+msgstr "法线贴图含粗糙度"
+
+msgid "__Offset"
+msgstr "偏移"
+
+msgid "__Position"
+msgstr "位置"
+
+msgid "__Range"
+msgstr "范围"
+
+msgid "__Remap"
+msgstr "遮罩重映射"
+
+msgid "__RenderQueue"
+msgstr "渲染队列"
+
+msgid "__Rendering"
+msgstr "渲染设置"
+
+msgid "__RenderingMode"
+msgstr "渲染模式"
+
+msgid "__Roughness"
+msgstr "粗糙度"
+
+msgid "__SelectModules"
+msgstr "选择模块"
+
+msgid "__SharedGradients"
+msgstr "共享渐变条"
+
+msgid "__SharedMask"
+msgstr "共享遮罩"
+
+msgid "__Stencil"
+msgstr "模板测试"
+
+msgid "__Strength"
+msgstr "强度"
+
+msgid "__Texture"
+msgstr "贴图"
+
+msgid "__Tiling"
+msgstr "平铺"
+
+msgid "__UV"
+msgstr "UV 通道"
