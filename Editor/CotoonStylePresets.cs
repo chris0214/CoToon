@@ -14,7 +14,7 @@ namespace Cotoon.Editor
 
     public static class CotoonStylePresets
     {
-        private const string RoleTag = "CotoonRole";
+        internal const string RoleTag = "CotoonRole";
         private const string StyleTag = "CotoonStyle";
         internal const string Hair = "_com_cotoon_hairspecular_Hair";
         internal const string ShadowBias = "_CTShadowBias";
@@ -44,7 +44,11 @@ namespace Cotoon.Editor
         {
             if (!material || !material.shader) return CotoonMaterialRole.Auto;
             if (material.shader.name == "CotoonFur") return CotoonMaterialRole.Fur;
-            string name = material.name;
+            return DetectNamedRole(material.name);
+        }
+
+        internal static CotoonMaterialRole DetectNamedRole(string name)
+        {
             var tokens = RoleBoundary.Split(name).Select(token => token.ToLowerInvariant()).ToArray();
             bool Has(params string[] words) => words.Any(word => word[0] > 127 ? name.Contains(word) :
                 tokens.Any(token => token.StartsWith(word, StringComparison.Ordinal)));
@@ -58,10 +62,10 @@ namespace Cotoon.Editor
             if (tokens.Contains("eye") || tokens.Contains("eyes") || Has("eyelash", "iris", "pupil", "瞳", "眼"))
                 return CotoonMaterialRole.Eye;
             if (Has("eyebrow", "face", "顔", "脸")) return CotoonMaterialRole.Face;
-            if (Has("hair", "bang", "髪", "头发")) return CotoonMaterialRole.Hair;
+            if (Has("hair", "bang", "髪", "头发", "頭髮", "前发", "后发", "ヘア", "发型")) return CotoonMaterialRole.Hair;
             if (Has("skin", "body", "肌", "皮肤")) return CotoonMaterialRole.Skin;
             if (Has("metal", "armor", "chrome", "shoe", "boot", "leather", "belt", "accessor", "金属")) return CotoonMaterialRole.MetalHard;
-            if (Has("cloth", "dress", "shirt", "stocking", "costume", "skirt", "coat", "jacket", "服", "布")) return CotoonMaterialRole.Cloth;
+            if (Has("cloth", "dress", "shirt", "stocking", "costume", "skirt", "coat", "jacket", "hoodie", "sweater", "pants", "trouser", "outfit", "服", "布", "衣", "裙", "裤", "褲", "コート", "スカート")) return CotoonMaterialRole.Cloth;
             if (Has("fur", "fluff", "毛皮")) return CotoonMaterialRole.Fur;
             return CotoonMaterialRole.Auto;
         }
@@ -214,7 +218,7 @@ namespace Cotoon.Editor
 
         internal static void TunePreview(Material material)
         {
-            // Temporary copies in the lighting lab must not touch the user's undo stack.
+            // Tune only a fresh copy. Both previews and conversion own their undo scope.
             var edit = new Edit(material);
             PlanRecommendation(material, edit);
             edit.Commit(new EditResult());
