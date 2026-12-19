@@ -26,6 +26,7 @@
 
 ## 致谢与许可
 
+感谢 GPT6.3 Astra 协助进行DEBUG
 感谢 lilxyzw 的 [NonToon](https://github.com/lilxyzw/NonToon) 和 [Shader Core](https://github.com/lilxyzw/Shader-Core)。光影效果与面板设计也参考了 [NaToon](https://github.com/chris0214/NaToon) 和 [lilToon](https://github.com/lilxyzw/lilToon)。
 
 新增代码采用 [MIT 许可](LICENSE)。上游代码、纹理、光照库及各自的许可见[第三方声明](THIRD_PARTY_NOTICES.md)。
